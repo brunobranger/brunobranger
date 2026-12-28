@@ -1,1 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 8" width="800" height="8"><rect y="3" width="800" height="1" fill="#6B1018"/><rect x="370" y="2" width="60" height="3" fill="#E11D2E"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="8" viewBox="0 0 800 8"><title></title><rect y="3.5" width="800" height="1" fill="#6E7681" opacity=".35"/><ellipse cx="-50" cy="4" rx="50" ry="2" fill="#B1BAC4"><animate attributeName="cx" values="-50;850" dur="6s" repeatCount="indefinite"/></ellipse></svg>
