@@ -1,43 +1,58 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:8B0F1A,100:E11D2E&height=230&section=header&text=Bruno%20Branger&fontColor=FFFFFF&fontSize=52&fontAlignY=34&desc=Full%20Stack%20Developer&descSize=20&descAlignY=60" width="100%" alt="Bruno Branger, Full Stack Developer"/>
-</div>
+<p align="center">
+  <a href="https://bruno-branger.vercel.app/"><img src="assets/terminal.svg" alt="Bruno Branger" /></a>
+</p>
+<p align="center"><strong>Full Stack Developer · Web · Mobile · Desktop</strong></p>
 
-<img src="./img/tech.svg" width="100%" alt="Lenguajes: JavaScript, TypeScript, Java, C++, Go, Python. Frontend, Mobile y Desktop: React.js, Tailwind CSS, React Native, Expo, Tauri. Backend: Node.js, Express.js, Spring Boot. Bases de Datos: PostgreSQL, SQLite, MongoDB. Herramientas: Git, GitHub, GitLab, Docker, CI/CD, Jira, Scrum, Unit Testing. Diseño: SOLID, Patrones de Diseño, Clean Code. IA: Claude, Gemini, GitHub Copilot, OpenCode"/>
+<img src="assets/divider.svg" alt="" width="100%" />
 
-## Estadísticas
+I am a Computer Engineering student at the University of Buenos Aires (FIUBA). I build web, mobile and desktop applications, mostly with TypeScript, React and Node.js.
 
-<img src="https://raw.githubusercontent.com/brunobranger/brunobranger/output/stats.svg" width="100%" alt="Estadísticas de GitHub"/>
+<img src="assets/divider.svg" alt="" width="100%" />
 
-## Proyectos
+## Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://www.fizzdo.app/"><img src="./img/fizzdo.svg" width="100%" align="top" alt="FizzDo"/></a><br/><a href="https://www.fizzdo.app/"><img src="./img/fizzdo-0.svg" width="100%" align="top" alt="Visitar web: FizzDo"/></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://bib-ecommerce.vercel.app/"><img src="./img/bib.svg" width="100%" align="top" alt="BiB Ecommerce"/></a><br/><a href="https://bib-ecommerce.vercel.app/"><img src="./img/bib-0.svg" width="50%" align="top" alt="Ver demo: BiB Ecommerce"/></a><a href="https://github.com/brunobranger/bib-ecommerce"><img src="./img/bib-1.svg" width="50%" align="top" alt="Ver código: BiB Ecommerce"/></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://qusisamimeza.github.io/Stardew-valley-web/"><img src="./img/stardew.svg" width="100%" align="top" alt="Stardew Valley Multiplayer"/></a><br/><a href="https://qusisamimeza.github.io/Stardew-valley-web/"><img src="./img/stardew-0.svg" width="50%" align="top" alt="Visitar web: Stardew Valley Multiplayer"/></a><a href="https://github.com/brunobranger/stardew-valley-multiplayer"><img src="./img/stardew-1.svg" width="50%" align="top" alt="Ver código: Stardew Valley Multiplayer"/></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://grupo-01.tp1.ingsoft1.fiuba.ar/signup"><img src="./img/matrimillas.svg" width="100%" align="top" alt="Matrimillas"/></a><br/><a href="https://grupo-01.tp1.ingsoft1.fiuba.ar/signup"><img src="./img/matrimillas-0.svg" width="50%" align="top" alt="Visitar web: Matrimillas"/></a><a href="https://github.com/brunobranger/matrimillas"><img src="./img/matrimillas-1.svg" width="50%" align="top" alt="Ver código: Matrimillas"/></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/brunobranger/lynx-clothing-ecommerce"><img src="./img/lynx.svg" width="100%" align="top" alt="Lynx Clothing Ecommerce"/></a><br/><a href="https://github.com/brunobranger/lynx-clothing-ecommerce"><img src="./img/lynx-0.svg" width="100%" align="top" alt="Ver código: Lynx Clothing Ecommerce"/></a>
-</td>
-</tr>
-</table>
+- **[FizzDo](https://www.fizzdo.app/)** - A productivity app for tasks, habits, routines, calendar, notes and focus sessions, available on Android, web and desktop. Built with React Native, Expo, Node.js, MongoDB, SQLite, Tauri and Kotlin widgets. *Personal project, private repository.*
+- **[BiB Ecommerce](https://github.com/brunobranger/bib-ecommerce)** - A full stack PC hardware store with cart, Mercado Pago checkout and admin panel. React, TypeScript, Tailwind CSS and PostgreSQL. **[Live demo →](https://bib-ecommerce.vercel.app/)**
+- **[Stardew Valley Multiplayer](https://github.com/brunobranger/stardew-valley-multiplayer)** - A client-server farming game with a Qt launcher and map editor, built in C++ with SDL2 for the Programming Workshop course. **[Website →](https://qusisamimeza.github.io/Stardew-valley-web/)**
+- **[Matrimillas](https://github.com/brunobranger/matrimillas)** - A points-based app for sharing household chores fairly, built for the Software Engineering I course with React, Spring Boot, PostgreSQL and Docker. **[Website →](https://grupo-01.tp1.ingsoft1.fiuba.ar/signup)**
+- **[Lynx Clothing](https://github.com/brunobranger/lynx-clothing-ecommerce)** - A clothing e-commerce built with React, TypeScript, Spring Boot and MySQL.
 
-## Contacto
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## Technical toolkit
+
+<p><b>Languages</b></p>
+<p><img src="https://skillicons.dev/icons?i=js,ts,java,cpp,go,py&theme=dark" alt="js,ts,java,cpp,go,py" /></p>
+<p>JavaScript · TypeScript · Java · C++ · Go · Python</p>
+
+<p><b>Frontend, mobile and desktop</b></p>
+<p><img src="https://skillicons.dev/icons?i=react,tailwind,tauri&theme=dark" alt="react,tailwind,tauri" /></p>
+<p>React.js · Tailwind CSS · React Native · Expo · Tauri</p>
+
+<p><b>Backend</b></p>
+<p><img src="https://skillicons.dev/icons?i=nodejs,express,spring&theme=dark" alt="nodejs,express,spring" /></p>
+<p>Node.js · Express.js · Spring Boot</p>
+
+<p><b>Databases</b></p>
+<p><img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb&theme=dark" alt="postgres,sqlite,mongodb" /></p>
+<p>PostgreSQL · SQLite · MongoDB</p>
+
+<p><b>Tools and practices</b></p>
+<p><img src="https://skillicons.dev/icons?i=git,github,gitlab,docker&theme=dark" alt="git,github,gitlab,docker" /></p>
+<p>Git · GitHub · GitLab · Docker · CI/CD · Jira · Scrum · Unit Testing</p>
+
+<p><b>Software design</b></p>
+<p>SOLID · Design Patterns · Clean Code</p>
+
+<p><b>AI tools</b></p>
+<p>Claude · Gemini · GitHub Copilot · OpenCode</p>
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+<h2 align="center">Find me online</h2>
 
 <p align="center">
-<a href="https://bruno-branger.vercel.app/"><img src="./img/portfolio.svg" width="32%" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/brunobranger"><img src="./img/linkedin.svg" width="32%" alt="LinkedIn"/></a>
-<a href="mailto:brunobranger@gmail.com"><img src="./img/email.svg" width="32%" alt="Email"/></a>
+  <a href="https://bruno-branger.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-121212?style=for-the-badge&logo=vercel&logoColor=E11D2E" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/brunobranger"><img src="https://img.shields.io/badge/LinkedIn-121212?style=for-the-badge&logo=linkedin&logoColor=E11D2E" alt="LinkedIn" /></a>
+  <a href="mailto:brunobranger@gmail.com"><img src="https://img.shields.io/badge/Email-121212?style=for-the-badge&logo=gmail&logoColor=E11D2E" alt="Email" /></a>
 </p>
