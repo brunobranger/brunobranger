@@ -15,11 +15,62 @@ I am a Computer Engineering student at the University of Buenos Aires (FIUBA). I
 
 ## Projects
 
-- **[FizzDo](https://www.fizzdo.app/)** - A productivity app for tasks, habits, routines, calendar, notes and focus sessions, available on Android, web and desktop. Built with React Native, Expo, Node.js, MongoDB, SQLite, Tauri and Kotlin widgets. *Personal project, private repository.*
-- **[BiB Ecommerce](https://github.com/brunobranger/bib-ecommerce)** - A full stack PC hardware store with cart, Mercado Pago checkout and admin panel. React, TypeScript, Tailwind CSS and PostgreSQL. **[Live demo →](https://bib-ecommerce.vercel.app/)**
-- **[Stardew Valley Multiplayer](https://github.com/brunobranger/stardew-valley-multiplayer)** - A client-server farming game with a Qt launcher and map editor, built in C++ with SDL2 for the Programming Workshop course. **[Website →](https://qusisamimeza.github.io/Stardew-valley-web/)**
-- **[Matrimillas](https://github.com/brunobranger/matrimillas)** - A points-based app for sharing household chores fairly, built for the Software Engineering I course with React, Spring Boot, PostgreSQL and Docker. **[Website →](https://grupo-01.tp1.ingsoft1.fiuba.ar/signup)**
-- **[Lynx Clothing](https://github.com/brunobranger/lynx-clothing-ecommerce)** - A clothing e-commerce built with React, TypeScript, Spring Boot and MySQL.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.fizzdo.app/">FizzDo</a></strong> · <em>Personal project</em><br/>
+      <sub>A productivity app for tasks, habits, routines, calendar, notes and focus sessions, available on Android, web and desktop.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/React_Native-121212?style=flat-square&logo=react&logoColor=A3A3A3" alt="React Native" />
+      <img src="https://img.shields.io/badge/Expo-121212?style=flat-square&logo=expo&logoColor=A3A3A3" alt="Expo" />
+      <img src="https://img.shields.io/badge/Node.js-121212?style=flat-square&logo=nodedotjs&logoColor=A3A3A3" alt="Node.js" />
+      <img src="https://img.shields.io/badge/MongoDB-121212?style=flat-square&logo=mongodb&logoColor=A3A3A3" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/SQLite-121212?style=flat-square&logo=sqlite&logoColor=A3A3A3" alt="SQLite" />
+      <img src="https://img.shields.io/badge/Tauri-121212?style=flat-square&logo=tauri&logoColor=A3A3A3" alt="Tauri" />
+      <img src="https://img.shields.io/badge/Kotlin-121212?style=flat-square&logo=kotlin&logoColor=A3A3A3" alt="Kotlin" /><br/><br/>
+      <a href="https://www.fizzdo.app/"><strong>Live demo →</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/brunobranger/bib-ecommerce">BiB Ecommerce</a></strong><br/>
+      <sub>A full stack PC hardware store with cart, Mercado Pago checkout and admin panel.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/React-121212?style=flat-square&logo=react&logoColor=A3A3A3" alt="React" />
+      <img src="https://img.shields.io/badge/TypeScript-121212?style=flat-square&logo=typescript&logoColor=A3A3A3" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-121212?style=flat-square&logo=tailwindcss&logoColor=A3A3A3" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/PostgreSQL-121212?style=flat-square&logo=postgresql&logoColor=A3A3A3" alt="PostgreSQL" /><br/><br/>
+      <a href="https://bib-ecommerce.vercel.app/"><strong>Live demo →</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/brunobranger/stardew-valley-multiplayer">Stardew Valley Multiplayer</a></strong><br/>
+      <sub>A client-server farming game with a Qt launcher and map editor, built in C++ with SDL2.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/C%2B%2B-121212?style=flat-square&logo=cplusplus&logoColor=A3A3A3" alt="C++" />
+      <img src="https://img.shields.io/badge/SDL2-121212?style=flat-square&logoColor=A3A3A3" alt="SDL2" />
+      <img src="https://img.shields.io/badge/Qt-121212?style=flat-square&logo=qt&logoColor=A3A3A3" alt="Qt" /><br/><br/>
+      <a href="https://qusisamimeza.github.io/Stardew-valley-web/"><strong>Website →</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/brunobranger/matrimillas">Matrimillas</a></strong><br/>
+      <sub>A points-based app for sharing household chores fairly, built for the Software Engineering I course.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/React-121212?style=flat-square&logo=react&logoColor=A3A3A3" alt="React" />
+      <img src="https://img.shields.io/badge/Spring_Boot-121212?style=flat-square&logo=springboot&logoColor=A3A3A3" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/PostgreSQL-121212?style=flat-square&logo=postgresql&logoColor=A3A3A3" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Docker-121212?style=flat-square&logo=docker&logoColor=A3A3A3" alt="Docker" /><br/><br/>
+      <a href="https://grupo-01.tp1.ingsoft1.fiuba.ar/signup"><strong>Website →</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/brunobranger/lynx-clothing-ecommerce">Lynx Clothing</a></strong><br/>
+      <sub>A clothing e-commerce built with React, TypeScript, Spring Boot and MySQL.</sub><br/><br/>
+      <img src="https://img.shields.io/badge/React-121212?style=flat-square&logo=react&logoColor=A3A3A3" alt="React" />
+      <img src="https://img.shields.io/badge/TypeScript-121212?style=flat-square&logo=typescript&logoColor=A3A3A3" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Spring_Boot-121212?style=flat-square&logo=springboot&logoColor=A3A3A3" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/MySQL-121212?style=flat-square&logo=mysql&logoColor=A3A3A3" alt="MySQL" /><br/><br/>
+      <a href="https://github.com/brunobranger/lynx-clothing-ecommerce"><strong>Repository →</strong></a>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
@@ -49,6 +100,19 @@ I am a Computer Engineering student at the University of Buenos Aires (FIUBA). I
 
 <p><b>AI tools</b></p>
 <p><img src="assets/tags-ai.svg" alt="Claude · Gemini · GitHub Copilot · OpenCode" /></p>
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+<p align="center"><img src="assets/label-stats.svg" alt="" height="28" /></p>
+<h2 align="center">GitHub stats</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=brunobranger&show_icons=true&include_all_commits=true&rank_icon=github&hide=stars,issues&bg_color=0D0D0D&border_color=2A2A2A&title_color=A3A3A3&text_color=8B949E&icon_color=3FB950" height="165" alt="Bruno's GitHub stats" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=brunobranger&layout=compact&langs_count=8&bg_color=0D0D0D&border_color=2A2A2A&title_color=A3A3A3&text_color=8B949E" height="165" alt="Most used languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=brunobranger&hide_total_contributions=true&background=0D0D0D&border=2A2A2A&stroke=2A2A2A&ring=3FB950&fire=3FB950&currStreakNum=A3A3A3&sideNums=A3A3A3&currStreakLabel=8B949E&sideLabels=8B949E&dates=8B949E" alt="GitHub streak" />
+</p>
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
